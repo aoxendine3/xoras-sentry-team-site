@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:;">
+<meta name="robots" content="noindex, nofollow">
+<title>Xoras Sentry Team — Coming Soon | Enterprise Secret Governance &amp; Audit Evidence</title>
+<style>
+:root{
+  --bg:#070b11;--panel:#0d131d;--panel2:#111926;--line:#1d2838;--line2:#2a3a50;
+  --tx:#e6edf5;--mut:#8b9bb0;--acc:#4c9aff;--acc2:#2f6fd6;--ok:#3fb950;--warn:#f0883e;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body{
+  background:
+    radial-gradient(900px 480px at 80% -10%, rgba(76,154,255,.14), transparent 60%),
+    radial-gradient(700px 420px at 10% 20%, rgba(47,111,214,.10), transparent 60%),
+    linear-gradient(rgba(76,154,255,.035) 1px,transparent 1px) 0 0/48px 48px,
+    linear-gradient(90deg,rgba(76,154,255,.035) 1px,transparent 1px) 0 0/48px 48px,
+    var(--bg);
+}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline}
+.banner{
+  background:linear-gradient(90deg,#132238,#192c49,#132238);
+  border-bottom:1px solid var(--line2);
+  padding:10px 20px;
+  text-align:center;
+  font-size:13.5px;
+  color:var(--tx);
+  letter-spacing:.2px;
+}
+.pill{
+  display:inline-block;
+  background:rgba(76,154,255,.18);
+  border:1px solid rgba(76,154,255,.45);
+  color:#8ec0ff;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.8px;
+  text-transform:uppercase;
+  padding:2px 9px;
+  border-radius:999px;
+  margin-right:10px;
+}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:22px 0;border-bottom:1px solid rgba(29,40,56,.7);
+}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:17px;letter-spacing:.2px}
+.mark{
+  width:32px;height:32px;border-radius:8px;
+  background:linear-gradient(135deg,#2f6fd6,#4c9aff 65%,#7cc4ff);
+  display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800;
+  box-shadow:0 6px 20px rgba(47,111,214,.35);
+}
+.brand small{display:block;font-size:11.5px;font-weight:500;color:var(--mut)}
+.status-chip{
+  font-family:var(--mono);font-size:12px;color:#8ec0ff;
+  background:rgba(76,154,255,.10);border:1px solid var(--line2);
+  padding:6px 12px;border-radius:6px;
+}
+.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+h1{font-size:clamp(34px,4.4vw,54px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em}
+.lede{font-size:18px;color:var(--mut);margin:0 0 28px;max-width:34em}
+.lede strong{color:var(--tx)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 20px;border-radius:8px;font-weight:600;font-size:15px;
+  border:1px solid var(--line2);background:var(--panel2);color:var(--tx);
+}
+.btn.pri{background:var(--acc2);border-color:var(--acc);color:#fff}
+.btn.pri:hover{background:#3a7fe6;text-decoration:none}
+.btn.locked{opacity:.72;cursor:not-allowed}
+.micro{margin-top:12px;font-size:13px;color:var(--mut)}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;
+}
+.vault{
+  background:linear-gradient(180deg,var(--panel2),var(--panel));
+  border:1px solid var(--line2);border-radius:14px;padding:24px;
+  box-shadow:0 20px 50px rgba(0,0,0,.45);
+}
+.vault-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;font-size:12px;color:var(--mut);font-family:var(--mono)}
+.vault-badge{color:var(--ok);background:rgba(63,185,80,.12);border:1px solid rgba(63,185,80,.35);padding:2px 8px;border-radius:4px}
+.metric-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.metric{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.metric b{display:block;font-size:22px;color:var(--tx);font-variant-numeric:tabular-nums}
+.metric span{font-size:12px;color:var(--mut)}
+.term{
+  background:#06090e;border:1px solid var(--line);border-radius:8px;padding:14px;
+  font-family:var(--mono);font-size:12px;color:#b8c7d9;line-height:1.55;overflow-x:auto;
+}
+.term .ok{color:var(--ok)}.term .acc{color:var(--acc)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 10px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 28px;max-width:44em}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card h3{margin:0 0 8px;font-size:16px;color:var(--tx)}
+.card p{margin:0;color:var(--mut);font-size:14.5px}
+.notice-box{
+  background:rgba(240,136,62,.08);border:1px solid rgba(240,136,62,.35);
+  border-radius:10px;padding:16px 20px;color:#f3c49b;font-size:14.5px;
+}
+footer{
+  padding:32px 0 48px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;
+  font-size:13px;color:var(--mut);
+}
+@media (max-width:860px){
+  .hero,.grid3{grid-template-columns:1fr}
+  .hero{padding:44px 0 36px}
+}
+</style>
+</head>
+<body>
+
+<div class="banner">
+  <span class="pill">Coming Soon</span>
+  <strong>Xoras Sentry Team</strong> is in locked private preview. Source repositories, binaries, and trial downloads are sealed until public release.
+</div>
+
+<div class="wrap">
+  <header class="nav">
+    <div class="brand">
+      <div class="mark">XS</div>
+      <div>Xoras Sentry Team<small>by XORAS Systems</small></div>
+    </div>
+    <div class="status-chip">STATUS: COMING SOON // PRIVATE ACCESS</div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Enterprise Secret Governance That Never Leaves Your Room.</h1>
+        <p class="lede">
+          Built for security teams, CISOs, and compliance auditors. <strong>Xoras Sentry Team</strong> pairs
+          zero-egress local AST detection with a tamper-evident receipt chain, live-key verification, policy-as-code,
+          and auditor-ready evidence exports — without uploading a single line of your code.
+        </p>
+        <div class="cta-row">
+          <a class="btn pri" href="mailto:xoras.systems@gmail.com?subject=Xoras%20Sentry%20Team%20Early%20Access">Request Private Access</a>
+          <span class="btn locked" aria-disabled="true">Downloads Locked (Coming Soon)</span>
+        </div>
+        <div class="micro">Separate commercial product from the open-source MIT CLI scanner. Proprietary &amp; All Rights Reserved.</div>
+      </div>
+
+      <div class="vault" aria-label="Product capability preview">
+        <div class="vault-head">
+          <span>SENTRY TEAM // ARCHITECTURE PREVIEW</span>
+          <span class="vault-badge">ZERO EGRESS</span>
+        </div>
+        <div class="metric-grid">
+          <div class="metric"><b>222</b><span>Gitleaks + AST Split-Token Rules</span></div>
+          <div class="metric"><b>100%</b><span>On-Premise Local Execution</span></div>
+          <div class="metric"><b>SHA-256</b><span>Chained &amp; Signed Audit Receipts</span></div>
+          <div class="metric"><b>40-Char</b><span>SHA-Pinned CI Gate Templates</span></div>
+        </div>
+        <div class="term">
+          <div><span class="acc">POSTURE</span>  127.0.0.1 local control plane · no external telemetry</div>
+          <div><span class="ok">EVIDENCE</span> Signed JSON + PDF audit pack with 64-hex key pin</div>
+          <div><span class="ok">ACCESS</span>   Private preview only — no public source or binary egress</div>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <h2>What Ships Inside Xoras Sentry Team</h2>
+      <p class="sub">Everything teams need to stop credential leaks before merge and hand auditors cryptographic proof — kept completely separate from our open-source CLI.</p>
+      <div class="grid3">
+        <div class="card">
+          <h3>Command-Center Dashboard</h3>
+          <p>Seven dedicated views for engineering and security leads: Overview, Findings, Repos, CI Gate, Audit Evidence, Activity, and Policy.</p>
+        </div>
+        <div class="card">
+          <h3>Signed Audit Evidence Packs</h3>
+          <p>Generates linked SHA-256 receipt chains plus signed JSON and PDF evidence reports verifiable offline against your pinned public key.</p>
+        </div>
+        <div class="card">
+          <h3>Policy-as-Code &amp; CI Gate</h3>
+          <p>Enforces per-repo <code>.sentry-policy.yml</code> rules and generates 40-character SHA-pinned GitHub Actions, GitLab CI, and pre-commit gates.</p>
+        </div>
+        <div class="card">
+          <h3>Explicit Live-Key Verification</h3>
+          <p>On-demand provider status checks (<code>LIVE</code> / <code>REVOKED</code>) triggered only when an operator clicks, never in the background and never logging secret values.</p>
+        </div>
+        <div class="card">
+          <h3>Guided Remediation Flow</h3>
+          <p>Turns every finding into concrete rotation links, git-history purge steps, and baseline tracking without exposing raw credentials.</p>
+        </div>
+        <div class="card">
+          <h3>Zero-Egress By Design</h3>
+          <p>Runs locally on your own hardware with strict Content-Security-Policy headers and zero third-party cloud dependencies.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="notice-box">
+        <strong>Private Release Notice:</strong> Xoras Sentry Team is proprietary software owned by Anthony J. Oxendine / XORAS Systems.
+        Source code and preview installers are intentionally locked and unavailable from this page until general availability.
+        For enterprise pilot inquiries, contact <a href="mailto:xoras.systems@gmail.com">xoras.systems@gmail.com</a>.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Anthony J. Oxendine / XORAS Systems. All rights reserved. Proprietary software.</span>
+    <span>Xoras Sentry Team — Coming Soon · Zero-Egress Landing Page</span>
+  </footer>
+</div>
+
+</body>
+</html>
