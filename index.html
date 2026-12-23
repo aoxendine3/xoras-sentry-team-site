@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:;">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:; media-src 'self';">
 <meta name="robots" content="noindex, nofollow">
 <title>Xoras Sentry Team — Coming Soon | Enterprise Secret Governance &amp; Audit Evidence</title>
 <style>
 :root{
-  --bg:#070b11;--panel:#0d131d;--panel2:#111926;--line:#1d2838;--line2:#2a3a50;
-  --tx:#e6edf5;--mut:#8b9bb0;--acc:#4c9aff;--acc2:#2f6fd6;--ok:#3fb950;--warn:#f0883e;
+  --bg:#060a10;--panel:#0c121c;--panel2:#111927;--line:#1b2636;--line2:#2b3c54;
+  --tx:#e8eff7;--mut:#8b9bb0;--acc:#4c9aff;--acc2:#2f6fd6;--ok:#3fb950;--warn:#f0883e;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
   --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 }
@@ -17,8 +17,8 @@
 html,body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 body{
   background:
-    radial-gradient(900px 480px at 80% -10%, rgba(76,154,255,.14), transparent 60%),
-    radial-gradient(700px 420px at 10% 20%, rgba(47,111,214,.10), transparent 60%),
+    radial-gradient(1000px 520px at 85% -8%, rgba(76,154,255,.16), transparent 60%),
+    radial-gradient(760px 440px at 12% 22%, rgba(47,111,214,.11), transparent 60%),
     linear-gradient(rgba(76,154,255,.035) 1px,transparent 1px) 0 0/48px 48px,
     linear-gradient(90deg,rgba(76,154,255,.035) 1px,transparent 1px) 0 0/48px 48px,
     var(--bg);
@@ -26,96 +26,87 @@ body{
 a{color:var(--acc);text-decoration:none}
 a:hover{text-decoration:underline}
 .banner{
-  background:linear-gradient(90deg,#132238,#192c49,#132238);
+  background:linear-gradient(90deg,#122036,#1a2f4f,#122036);
   border-bottom:1px solid var(--line2);
-  padding:10px 20px;
-  text-align:center;
-  font-size:13.5px;
-  color:var(--tx);
-  letter-spacing:.2px;
+  padding:10px 20px;text-align:center;font-size:13.5px;color:var(--tx);
 }
 .pill{
-  display:inline-block;
-  background:rgba(76,154,255,.18);
-  border:1px solid rgba(76,154,255,.45);
-  color:#8ec0ff;
-  font-size:11px;
-  font-weight:700;
-  letter-spacing:.8px;
-  text-transform:uppercase;
-  padding:2px 9px;
-  border-radius:999px;
-  margin-right:10px;
+  display:inline-block;background:rgba(76,154,255,.18);border:1px solid rgba(76,154,255,.48);
+  color:#92c3ff;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;
+  padding:2px 9px;border-radius:999px;margin-right:10px;
 }
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
 header.nav{
-  display:flex;align-items:center;justify-content:space-between;
-  padding:22px 0;border-bottom:1px solid rgba(29,40,56,.7);
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
+  padding:22px 0;border-bottom:1px solid rgba(27,38,54,.8);
 }
-.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:17px;letter-spacing:.2px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:17px}
 .mark{
-  width:32px;height:32px;border-radius:8px;
+  width:34px;height:34px;border-radius:8px;
   background:linear-gradient(135deg,#2f6fd6,#4c9aff 65%,#7cc4ff);
   display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800;
-  box-shadow:0 6px 20px rgba(47,111,214,.35);
+  box-shadow:0 8px 24px rgba(47,111,214,.38);
 }
 .brand small{display:block;font-size:11.5px;font-weight:500;color:var(--mut)}
 .status-chip{
-  font-family:var(--mono);font-size:12px;color:#8ec0ff;
-  background:rgba(76,154,255,.10);border:1px solid var(--line2);
-  padding:6px 12px;border-radius:6px;
+  font-family:var(--mono);font-size:12px;color:#92c3ff;
+  background:rgba(76,154,255,.10);border:1px solid var(--line2);padding:6px 12px;border-radius:6px;
 }
-.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-h1{font-size:clamp(34px,4.4vw,54px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em}
-.lede{font-size:18px;color:var(--mut);margin:0 0 28px;max-width:34em}
+.hero{padding:64px 0 48px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+h1{font-size:clamp(34px,4.2vw,54px);line-height:1.07;margin:0 0 18px;letter-spacing:-.02em}
+.lede{font-size:18px;color:var(--mut);margin:0 0 26px;max-width:34em}
 .lede strong{color:var(--tx)}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .btn{
-  display:inline-flex;align-items:center;gap:8px;
-  padding:12px 20px;border-radius:8px;font-weight:600;font-size:15px;
-  border:1px solid var(--line2);background:var(--panel2);color:var(--tx);
+  display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:8px;
+  font-weight:600;font-size:15px;border:1px solid var(--line2);background:var(--panel2);color:var(--tx);
 }
 .btn.pri{background:var(--acc2);border-color:var(--acc);color:#fff}
 .btn.pri:hover{background:#3a7fe6;text-decoration:none}
 .btn.locked{opacity:.72;cursor:not-allowed}
 .micro{margin-top:12px;font-size:13px;color:var(--mut)}
-.card{
-  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;
-}
-.vault{
+.media-frame{
   background:linear-gradient(180deg,var(--panel2),var(--panel));
-  border:1px solid var(--line2);border-radius:14px;padding:24px;
-  box-shadow:0 20px 50px rgba(0,0,0,.45);
+  border:1px solid var(--line2);border-radius:14px;padding:12px;
+  box-shadow:0 24px 60px rgba(0,0,0,.55);
 }
-.vault-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;font-size:12px;color:var(--mut);font-family:var(--mono)}
-.vault-badge{color:var(--ok);background:rgba(63,185,80,.12);border:1px solid rgba(63,185,80,.35);padding:2px 8px;border-radius:4px}
-.metric-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
-.metric{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
-.metric b{display:block;font-size:22px;color:var(--tx);font-variant-numeric:tabular-nums}
-.metric span{font-size:12px;color:var(--mut)}
-.term{
-  background:#06090e;border:1px solid var(--line);border-radius:8px;padding:14px;
-  font-family:var(--mono);font-size:12px;color:#b8c7d9;line-height:1.55;overflow-x:auto;
-}
-.term .ok{color:var(--ok)}.term .acc{color:var(--acc)}
+.media-frame video,.media-frame img{width:100%;height:auto;display:block;border-radius:9px;border:1px solid var(--line)}
+.media-cap{display:flex;justify-content:space-between;align-items:center;padding:10px 6px 4px;font-size:12px;color:var(--mut);font-family:var(--mono)}
+.ok-tag{color:var(--ok)}
 section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font-size:28px;margin:0 0 10px;letter-spacing:-.01em}
-.sub{color:var(--mut);margin:0 0 28px;max-width:44em}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card h3{margin:0 0 8px;font-size:16px;color:var(--tx)}
+h2{font-size:30px;margin:0 0 10px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 28px;max-width:46em}
+.walk-grid{display:grid;grid-template-columns:360px 1fr;gap:22px;align-items:start}
+.steps{display:flex;flex-direction:column;gap:10px}
+.step-btn{
+  text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:14px 16px;color:var(--mut);cursor:pointer;font:inherit;transition:border-color .15s,background .15s;
+}
+.step-btn:hover{border-color:var(--line2);color:var(--tx)}
+.step-btn.on{background:#132033;border-color:var(--acc);color:var(--tx)}
+.step-btn b{display:block;font-size:15px;color:var(--tx);margin-bottom:3px}
+.step-btn span{font-size:13.5px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{margin:0 0 8px;font-size:16.5px}
 .card p{margin:0;color:var(--mut);font-size:14.5px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+table.cmp{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.cmp th,.cmp td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;font-size:14.5px}
+.cmp th{background:var(--panel2);color:var(--mut);font-size:12.5px;text-transform:uppercase;letter-spacing:.6px}
+.cmp td.yes{color:var(--ok);font-weight:600}
 .notice-box{
   background:rgba(240,136,62,.08);border:1px solid rgba(240,136,62,.35);
-  border-radius:10px;padding:16px 20px;color:#f3c49b;font-size:14.5px;
+  border-radius:10px;padding:18px 22px;color:#f3c49b;font-size:14.5px;
 }
 footer{
   padding:32px 0 48px;border-top:1px solid var(--line);
   display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;
   font-size:13px;color:var(--mut);
 }
-@media (max-width:860px){
-  .hero,.grid3{grid-template-columns:1fr}
-  .hero{padding:44px 0 36px}
+@media (max-width:920px){
+  .hero,.walk-grid,.gallery,.grid3{grid-template-columns:1fr}
+  .hero{padding:40px 0 32px}
 }
 </style>
 </head>
@@ -123,7 +114,7 @@ footer{
 
 <div class="banner">
   <span class="pill">Coming Soon</span>
-  <strong>Xoras Sentry Team</strong> is in locked private preview. Source repositories, binaries, and trial downloads are sealed until public release.
+  <strong>Xoras Sentry Team</strong> is in locked private preview. Source repositories, installers, and preview binaries stay sealed until general release.
 </div>
 
 <div class="wrap">
@@ -132,7 +123,7 @@ footer{
       <div class="mark">XS</div>
       <div>Xoras Sentry Team<small>by XORAS Systems</small></div>
     </div>
-    <div class="status-chip">STATUS: COMING SOON // PRIVATE ACCESS</div>
+    <div class="status-chip">STATUS: COMING SOON // ZERO-EGRESS PREVIEW</div>
   </header>
 
   <main>
@@ -140,9 +131,9 @@ footer{
       <div>
         <h1>Enterprise Secret Governance That Never Leaves Your Room.</h1>
         <p class="lede">
-          Built for security teams, CISOs, and compliance auditors. <strong>Xoras Sentry Team</strong> pairs
-          zero-egress local AST detection with a tamper-evident receipt chain, live-key verification, policy-as-code,
-          and auditor-ready evidence exports — without uploading a single line of your code.
+          Built for security teams, CISOs, and compliance auditors. <strong>Xoras Sentry Team</strong> unifies
+          222 secret rules, AST split-token detection, explicit live-key verification, SHA-pinned CI gates, and
+          signed JSON + PDF audit evidence — 100% locally on your own hardware.
         </p>
         <div class="cta-row">
           <a class="btn pri" href="mailto:xoras.systems@gmail.com?subject=Xoras%20Sentry%20Team%20Early%20Access">Request Private Access</a>
@@ -151,54 +142,80 @@ footer{
         <div class="micro">Separate commercial product from the open-source MIT CLI scanner. Proprietary &amp; All Rights Reserved.</div>
       </div>
 
-      <div class="vault" aria-label="Product capability preview">
-        <div class="vault-head">
-          <span>SENTRY TEAM // ARCHITECTURE PREVIEW</span>
-          <span class="vault-badge">ZERO EGRESS</span>
-        </div>
-        <div class="metric-grid">
-          <div class="metric"><b>222</b><span>Gitleaks + AST Split-Token Rules</span></div>
-          <div class="metric"><b>100%</b><span>On-Premise Local Execution</span></div>
-          <div class="metric"><b>SHA-256</b><span>Chained &amp; Signed Audit Receipts</span></div>
-          <div class="metric"><b>40-Char</b><span>SHA-Pinned CI Gate Templates</span></div>
-        </div>
-        <div class="term">
-          <div><span class="acc">POSTURE</span>  127.0.0.1 local control plane · no external telemetry</div>
-          <div><span class="ok">EVIDENCE</span> Signed JSON + PDF audit pack with 64-hex key pin</div>
-          <div><span class="ok">ACCESS</span>   Private preview only — no public source or binary egress</div>
+      <div class="media-frame">
+        <video controls preload="metadata" poster="assets/command-center-preview.png" aria-label="Xoras Sentry Team Walkthrough Video">
+          <source src="assets/xoras-sentry-team-walkthrough.mp4" type="video/mp4">
+        </video>
+        <div class="media-cap">
+          <span>WALKTHROUGH // 68s PRODUCT BRIEFING</span>
+          <span class="ok-tag">56 / 56 TESTS PASS</span>
         </div>
       </div>
     </div>
 
     <section>
-      <h2>What Ships Inside Xoras Sentry Team</h2>
-      <p class="sub">Everything teams need to stop credential leaks before merge and hand auditors cryptographic proof — kept completely separate from our open-source CLI.</p>
-      <div class="grid3">
-        <div class="card">
-          <h3>Command-Center Dashboard</h3>
-          <p>Seven dedicated views for engineering and security leads: Overview, Findings, Repos, CI Gate, Audit Evidence, Activity, and Policy.</p>
+      <h2>Interactive Product Walkthrough</h2>
+      <p class="sub">Step through how Xoras Sentry Team moves from local detection to auditor-ready cryptographic proof without uploading a single byte of source code.</p>
+      <div class="walk-grid">
+        <div class="steps" role="tablist">
+          <button class="step-btn on" data-img="assets/command-center-preview.png" data-cap="Command Center Overview — 7 views, repo heat map, and redacted risk triage">
+            <b>1. Command-Center Triage</b>
+            <span>Monitor open findings, severity heat by repo, and owner assignments across all watched repositories.</span>
+          </button>
+          <button class="step-btn" data-img="assets/command-center-preview.png" data-cap="AST Split-Token Engine — catches concatenated secrets and git history leaks locally">
+            <b>2. Code-Aware &amp; History Scanning</b>
+            <span>Matches 222 gitleaks rules plus AST split-token joins across every branch and commit — zero cloud upload.</span>
+          </button>
+          <button class="step-btn" data-img="assets/evidence-pack-preview.png" data-cap="Signed Audit Evidence — chained SHA-256 receipts with Ed25519 signature verification">
+            <b>3. Signed Audit Evidence Packs</b>
+            <span>Export tamper-evident JSON, PDF, and <code>.sig</code> bundles verifiable offline against your 64-hex public key.</span>
+          </button>
+          <button class="step-btn" data-img="assets/evidence-pack-preview.png" data-cap="SHA-Pinned CI Gate — enforces .sentry-policy.yml before merge without leaking values">
+            <b>4. Policy-as-Code &amp; SHA-Pinned CI</b>
+            <span>Enforce per-repo <code>.sentry-policy.yml</code> rules with 40-char SHA-pinned GitHub Actions and pre-commit hooks.</span>
+          </button>
         </div>
-        <div class="card">
-          <h3>Signed Audit Evidence Packs</h3>
-          <p>Generates linked SHA-256 receipt chains plus signed JSON and PDF evidence reports verifiable offline against your pinned public key.</p>
-        </div>
-        <div class="card">
-          <h3>Policy-as-Code &amp; CI Gate</h3>
-          <p>Enforces per-repo <code>.sentry-policy.yml</code> rules and generates 40-character SHA-pinned GitHub Actions, GitLab CI, and pre-commit gates.</p>
-        </div>
-        <div class="card">
-          <h3>Explicit Live-Key Verification</h3>
-          <p>On-demand provider status checks (<code>LIVE</code> / <code>REVOKED</code>) triggered only when an operator clicks, never in the background and never logging secret values.</p>
-        </div>
-        <div class="card">
-          <h3>Guided Remediation Flow</h3>
-          <p>Turns every finding into concrete rotation links, git-history purge steps, and baseline tracking without exposing raw credentials.</p>
-        </div>
-        <div class="card">
-          <h3>Zero-Egress By Design</h3>
-          <p>Runs locally on your own hardware with strict Content-Security-Policy headers and zero third-party cloud dependencies.</p>
+
+        <div class="media-frame">
+          <img id="walkImg" src="assets/command-center-preview.png" alt="Xoras Sentry Team Preview">
+          <div class="media-cap">
+            <span id="walkCap">Command Center Overview — 7 views, repo heat map, and redacted risk triage</span>
+            <span class="ok-tag">LOCAL-FIRST</span>
+          </div>
         </div>
       </div>
+    </section>
+
+    <section>
+      <h2>Visual Proof: Command Center &amp; Offline Evidence</h2>
+      <p class="sub">Real interface previews from the Xoras Sentry Team desktop build.</p>
+      <div class="gallery">
+        <div class="media-frame">
+          <img src="assets/command-center-preview.png" alt="Xoras Sentry Team Command Center UI">
+          <div class="media-cap"><span>7-VIEW COMMAND CENTER</span><span class="ok-tag">0 CONSOLE ERRORS</span></div>
+        </div>
+        <div class="media-frame">
+          <img src="assets/evidence-pack-preview.png" alt="Audit Evidence and Signed Receipt Chain">
+          <div class="media-cap"><span>ED25519 + SHA-256 RECEIPTS</span><span class="ok-tag">OFFLINE VERIFY</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why Teams Replace Cloud Scanners With Xoras Sentry Team</h2>
+      <p class="sub">Most organizations bolt together separate cloud vendors for secret scanning, live-key checks, and CI gating. Xoras Sentry Team unifies all of them locally.</p>
+      <table class="cmp">
+        <thead>
+          <tr><th>Capability</th><th>Typical Cloud Tools</th><th>Xoras Sentry Team</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Source code stays on your hardware</td><td>Uploads repos / diffs to vendor cloud</td><td class="yes">100% Local (Zero Egress)</td></tr>
+          <tr><td>AST split-token &amp; 222 secret rules</td><td>Regex-only or separate plugins</td><td class="yes">Unified in one engine</td></tr>
+          <tr><td>Explicit LIVE / REVOKED key checks</td><td>Background auto-probing or separate tool</td><td class="yes">Operator-triggered only</td></tr>
+          <tr><td>Signed JSON + PDF audit evidence</td><td>Cloud dashboard screenshots</td><td class="yes">Ed25519 + SHA-256 chain</td></tr>
+          <tr><td>40-char SHA-pinned CI templates</td><td>Manual workflow hardening</td><td class="yes">Generated &amp; policy-checked</td></tr>
+        </tbody>
+      </table>
     </section>
 
     <section>
@@ -216,5 +233,15 @@ footer{
   </footer>
 </div>
 
+<script>
+document.querySelectorAll('.step-btn').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.step-btn').forEach((b) => b.classList.remove('on'));
+    btn.classList.add('on');
+    document.getElementById('walkImg').src = btn.dataset.img;
+    document.getElementById('walkCap').textContent = btn.dataset.cap;
+  });
+});
+</script>
 </body>
 </html>
