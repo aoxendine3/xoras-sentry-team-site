@@ -1,11 +1,10 @@
 # Xoras Sentry Team Site
 
-Public web front for the **Xoras Sentry Team** — a local-first, fail-closed repository auditing and supply-chain verification workbench built by **Anthony Oxendine / XORAS Systems**.
+Public web front for the **Xoras Sentry Team** — a local app for finding leaked keys across projects built by **Anthony Oxendine / XORAS Systems**.
 
 ## What It Presents
-- **Live Repository Security Posture:** Local static analysis, secret scanning, dependency hygiene, and SHA-256 receipt verification without sending private source trees to external cloud services.
-- **Multi-Agent Review Workflow:** Transparent audit trails separating worker execution from independent critic review and final verification gates.
-- **Cross-Platform Coverage:** Designed for Apple Silicon (macOS M4) and Windows execution nodes using standard reproducible CLI workflows.
+- What XORAS Sentry Team does, its planned price, and that it is not on sale yet.
+- What leaves a customer's computer, when, and to whom.
 
 ## Architecture & Companion Repositories
 - **Core Scanner:** [`aoxendine3/xoras-sentry`](https://github.com/aoxendine3/xoras-sentry) — open security scanning engine and CI workflow templates.
